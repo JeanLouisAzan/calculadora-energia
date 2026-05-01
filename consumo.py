@@ -1,10 +1,22 @@
-# v1 - cálculo básico
+# v2 - cálculo con validación
 
-potencia = float(input("Potencia (W): "))
-horas = float(input("Horas por día: "))
-dias = int(input("Días al mes: "))
+try:
+    print("=== CALCULADORA DE CONSUMO ELÉCTRICO ===")
 
-consumo = (potencia * horas * dias) / 1000
+    potencia = float(input("Potencia (W): "))
+    horas = float(input("Horas por día: "))
+    dias = int(input("Días al mes: "))
 
-print(f"Consumo mensual: {consumo} kWh")
-print(f"Estoy probando si sale esto en otro branch que acabo de crear llamado: calculo-co2")
+    if potencia <= 0:
+        print("Error: potencia inválida")
+    else:
+        consumo = (potencia * horas * dias) / 1000
+
+        print(f"Consumo mensual: {consumo:.2f} kWh")
+        precio_kwh = float(input("Precio por kWh: "))
+        costo = consumo * precio_kwh
+
+        print(f"Costo mensual: S/ {costo:.2f}")
+        
+except:
+    print("Error: entrada inválida")
