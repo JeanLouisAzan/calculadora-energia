@@ -13,6 +13,10 @@ try:
         consumo = (potencia * horas * dias) / 1000
 
         print(f"Consumo mensual: {consumo:.2f} kWh")
+        precio_kwh = float(input("Precio por kWh: "))
+        costo = consumo * precio_kwh
 
+        print(f"Costo mensual: S/ {costo:.2f}")
+        
 except:
     print("Error: entrada inválida")
