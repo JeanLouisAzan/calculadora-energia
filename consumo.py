@@ -10,7 +10,7 @@ try:
     if potencia <= 0:
         print("Error: potencia inválida")
     else:
-        consumo = (potencia * horas * dias) / 1000
+        consumo = (potencia * horas * dias * 1.1) / 1000
 
         print(f"Consumo mensual: {consumo:.2f} kWh")
         precio_kwh = float(input("Precio por kWh: "))
