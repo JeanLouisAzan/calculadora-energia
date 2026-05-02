@@ -1,7 +1,7 @@
 # v2 - cálculo con validación
 
 try:
-    print("=== VERSION FINAL DE PRINT DE AZÁN ===")
+    print("=== VERSION PR B ===")
 
     potencia = float(input("Potencia (W): "))
     horas = float(input("Horas por día: "))
