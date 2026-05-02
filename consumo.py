@@ -1,7 +1,7 @@
 # v2 - cálculo con validación
 
 try:
-    print("=== CALCULADORA DE CONSUMO ELÉCTRICO ===")
+    print("=== VERSION PR A ===")
 
     potencia = float(input("Potencia (W): "))
     horas = float(input("Horas por día: "))
@@ -10,7 +10,7 @@ try:
     if potencia <= 0:
         print("Error: potencia inválida")
     else:
-        consumo = (potencia * horas * dias) / 1000
+        consumo = (potencia * horas * dias * 1.1) / 950
 
         print(f"Consumo mensual: {consumo:.2f} kWh")
         precio_kwh = float(input("Precio por kWh: "))
