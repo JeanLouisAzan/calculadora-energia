@@ -1,7 +1,7 @@
 # v2 - cálculo con validación
 
 try:
-    print("=== CALCULADORA DE CONSUMO ELÉCTRICO ===")
+    print("=== VERSION DESDE BRANCH ===")
 
     potencia = float(input("Potencia (W): "))
     horas = float(input("Horas por día: "))
